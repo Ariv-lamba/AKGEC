@@ -1,0 +1,18 @@
+# Compiled programs have no extension on macOS and Linux,
+# so ignore every file without one (folders are still scanned)
+*
+!*/
+!*.*
+!LICENSE
+
+# Build output
+output/
+*.dSYM/
+*.exe
+*.o
+*.out
+
+# macOS and editors
+.DS_Store
+.vscode/
+.cph/
